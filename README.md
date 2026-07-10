@@ -4,10 +4,10 @@ Data Analyst with experience in operational reporting, business performance anal
 
 ## About Me
 
-- Comfortable moving between raw data, SQL queries, and finished dashboards — I like owning a problem end to end, from extraction to the final report.
+- Comfortable moving between raw data, SQL queries, and finished dashboards; I like owning a problem end to end, from extraction to the final report.
 - Spend a fair amount of time in the exploratory phase: profiling data, checking assumptions, and looking for what doesn't add up before drawing conclusions.
 - Have worked with large operational datasets (20K+ records) and validated data at scale, so accuracy and consistency checks are second nature, not an afterthought.
-- Prefer answering "why does this matter to the business" over just reporting numbers — most of my project work ties back to a decision someone actually needs to make.
+- Prefer answering "why does this matter to the business" over just reporting numbers, most of my project work ties back to a decision someone actually needs to make.
 - Still learning, mostly by rebuilding earlier projects with better methods once I know more.
 
 ## Technical Skills
@@ -66,9 +66,9 @@ Data Analyst with experience in operational reporting, business performance anal
 - Postgraduate coursework in Data Science and AI, with an emphasis on applied modeling rather than theory alone.
 - Building end-to-end ETL pipelines that connect raw sources to clean, query-ready datasets.
 - Using n8n and Apps Script to automate reporting tasks that would otherwise be manual.
-- Applying AI tools within analysis workflows — not as a replacement for judgment, but to cut down time spent on repetitive steps.
+- Applying AI tools within analysis workflows and not as a replacement for judgment, but to cut down time spent on repetitive steps.
 - Sharpening SQL for more complex business logic: window functions, CTEs, performance-aware queries.
 
 ## How I Use GitHub
 
-This is where I document real work, not polished case studies. Repos here range from full projects — churn prediction, e-commerce analytics, taxi demand analysis — to smaller experiments still being figured out. I use it to track how a project evolved, revisit earlier decisions, and improve on approaches that didn't hold up the second time around.
+This is where I document real work, not polished case studies. Repos here range from full projects - churn prediction, e-commerce analytics, taxi demand analysis to smaller experiments still being figured out. I use it to track how a project evolved, revisit earlier decisions, and improve on approaches that didn't hold up the second time around.
