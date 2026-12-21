@@ -1,74 +1,102 @@
-# Simran Tyagi
+# Hi, I'm Simran Tyagi 👋
 
-Data Analyst with experience in operational reporting, business performance analysis, and predictive modeling. I've worked on churn prediction, KPI dashboards, and large-scale transactional datasets, mostly using SQL, Python, and Power BI. Currently doing a postgraduate program in Data Science and AI at IIIT-Bangalore, with a focus on applying automation and AI to analytics workflows.
+**Data Analyst | Business Intelligence | SQL • Python • Power BI**
+
+I turn raw data into reliable analysis and clear business insights. My work focuses on SQL-based analytics, data preparation, data quality, dimensional modelling, and interactive Power BI reporting.
+
+I have professional experience in operational reporting at EXL Services and have built end-to-end portfolio projects across e-commerce analytics, sales and marketing BI, and automated retail ETL.
+
+---
 
 ## About Me
 
-- Comfortable moving between raw data, SQL queries, and finished dashboards; I like owning a problem end to end, from extraction to the final report.
-- Spend a fair amount of time in the exploratory phase: profiling data, checking assumptions, and looking for what doesn't add up before drawing conclusions.
-- Have worked with large operational datasets (20K+ records) and validated data at scale, so accuracy and consistency checks are second nature, not an afterthought.
-- Prefer answering "why does this matter to the business" over just reporting numbers, most of my project work ties back to a decision someone actually needs to make.
-- Still learning, mostly by rebuilding earlier projects with better methods once I know more.
+- 🎓 Completed the academic coursework for the **Post Graduate Program in Data Science and Artificial Intelligence at IIIT Bangalore**; final result is awaited and additional sessions are ongoing.
+- 💼 Former Associate at **EXL Services**, supporting operational reporting, KPI tracking, data validation, and ad-hoc analysis.
+- 🔎 Interested in understanding the business question behind a metric—not just presenting the number.
+- 🧩 Enjoy working across the analytics workflow: profiling raw data, writing SQL, validating results, modelling data, and communicating findings through dashboards.
+- 🎯 Exploring opportunities in **Data Analytics, Business Intelligence, and Power BI**.
 
 ## Technical Skills
 
-**Languages**
+| Area | Tools and Skills |
+|---|---|
+| BI & Reporting | Power BI, DAX, Power Query, Advanced Excel, KPI Reporting |
+| Programming & Analysis | SQL, Python, Pandas, NumPy, Matplotlib |
+| Databases | PostgreSQL, MySQL |
+| Data Engineering | ETL Pipelines, Data Cleaning, Data Profiling, Data Quality Validation |
+| Analytics | EDA, Cohort Analysis, RFM Segmentation, Customer and Sales Analysis |
+| Data Modelling | Star Schema, Fact and Dimension Tables, Reporting Views |
+| Workflow & Version Control | Git, GitHub, Google Apps Script, n8n |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+## Featured Projects
 
-**Data Analysis**
+### 1. Olist E-Commerce Analytics
+**PostgreSQL 16 · SQL · Power BI · DAX · Customer Analytics**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+An end-to-end e-commerce analytics project combining SQL-based customer intelligence with a Power BI business performance dashboard.
 
-**Visualization**
+- Reconciled **99,441 raw orders** to **98,199 eligible orders** through defined data preparation and exclusion rules.
+- Analysed **94,983 customers** and identified a **3.04% repeat-purchase rate** under the project's eligibility definition.
+- Used cohort analysis and RFM segmentation to examine customer purchasing and retention patterns.
+- Built a star-schema-oriented Power BI model with **4 fact tables and 4 dimensions**.
+- Developed a four-page dashboard covering executive performance, sales, and delivery.
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=plotly&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
+[View project repository](https://github.com/Simran8860/olist-customer-retention-analysis)
 
-**Databases & Data Warehousing**
+### 2. Regional Sales & Marketing BI Dashboard
+**PostgreSQL 16 · SQL · Power BI · DAX · Python · Data Modelling**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
+A portfolio BI solution built on synthetic Indian e-commerce data, integrating a PostgreSQL analytics layer with Power BI reporting.
 
-**Cloud Platforms**
+- Structured the data across raw, staging, and analytics layers.
+- Built a dimensional model with **4 dimensions, 7 fact tables, and 8 reporting views**.
+- Analysed sales, product profitability, customer behaviour, campaign performance, payments, returns, and delivery operations.
+- Built Power BI reporting to track revenue, profit, repeat customers, campaign-attributed performance, and operational KPIs.
+- Documented data-grain and aggregation considerations to avoid double-counting across one-to-many fact tables.
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+*The dataset is synthetic and the findings are illustrative, not results from a real business.*
 
-**BI Tools**
+[View project repository](https://github.com/Simran8860/Regional-Sales-Marketing-BI)
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+### 3. Automated Retail ETL Pipeline
+**Python · Pandas · NumPy · Regex · JSON Configuration**
 
-**Automation**
+A configuration-driven pipeline designed to turn inconsistent retail transaction exports into analysis-ready data.
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=flat&logo=google&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat&logo=fastapi&logoColor=white)
+- Processed **718,457 raw records** and removed **34,212 exact duplicate rows**, producing **684,245 analytical records**.
+- Parsed **100% of item prices and order dates** in the full-scale run.
+- Standardized **138 raw state spellings into 47 state values** using configurable mappings.
+- Implemented profiling, critical and advisory data-quality flags, quarantine logic, and reconciliation checks.
+- Generated cleaned data, quality reports, validation summaries, and execution logs.
 
-**Version Control**
+[View project repository](https://github.com/Simran8860/automated-retail-etl-pipeline)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+---
 
-**Core Competencies**
+## Professional Experience
 
-`Data Cleaning` `EDA` `Data Modeling` `Data Storytelling` `Dashboard Development` `KPI Reporting`
+**Associate — EXL Services** | Jan 2023 – May 2024
 
-## Current Focus
+- Maintained operational reports and Excel dashboards to track KPIs, productivity, and daily business performance.
+- Extracted, validated, and monitored **20K+ operational records** for reporting and process tracking.
+- Used SQL and Excel for ad-hoc and pilot-project reporting, identifying data inconsistencies and supporting reporting accuracy.
+- Coordinated reporting activities for a high-volume pilot project while meeting delivery timelines and SLAs.
 
-- Postgraduate coursework in Data Science and AI, with an emphasis on applied modeling rather than theory alone.
-- Building end-to-end ETL pipelines that connect raw sources to clean, query-ready datasets.
-- Using n8n and Apps Script to automate reporting tasks that would otherwise be manual.
-- Applying AI tools within analysis workflows and not as a replacement for judgment, but to cut down time spent on repetitive steps.
-- Sharpening SQL for more complex business logic: window functions, CTEs, performance-aware queries.
+## Education
 
-## How I Use GitHub
+**IIIT Bangalore**  
+Post Graduate Program in Data Science and Artificial Intelligence  
+Academic coursework completed; final result awaited.
 
-This is where I document real work, not polished case studies. Repos here range from full projects - churn prediction, e-commerce analytics, taxi demand analysis to smaller experiments still being figured out. I use it to track how a project evolved, revisit earlier decisions, and improve on approaches that didn't hold up the second time around.
+**Atma Ram Sanatan Dharma College, University of Delhi** | 2016 – 2019  
+Bachelor of Science (Electronics)
+
+## Let's Connect
+
+- 📍 Ghaziabad, India
+- 💼 [LinkedIn](https://www.linkedin.com/)
+- 🧑‍💻 [GitHub](https://github.com/Simran8860)
+
+---
+
+*I use GitHub to document practical work, explain analytical decisions, and keep improving how I approach data problems.*
