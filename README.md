@@ -1,5 +1,10 @@
 # Hi, I'm Simran Tyagi 👋
 
+<p align="center">
+  <img src="neural_connections_github_banner.gif" alt="Neural Connections animated banner" width="100%" />
+</p>
+
+
 **Data Analyst | Business Intelligence | SQL • Python • Power BI**
 
 I turn raw data into reliable analysis and clear business insights. My work focuses on SQL-based analytics, data preparation, data quality, dimensional modelling, and interactive Power BI reporting.
