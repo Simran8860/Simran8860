@@ -85,8 +85,7 @@ A configuration-driven pipeline designed to turn inconsistent retail transaction
 ## Education
 
 **IIIT Bangalore**  
-Post Graduate Program in Data Science and Artificial Intelligence  
-Academic coursework completed; final result awaited.
+Pursuing Post Graduate Program in Data Science and Artificial Intelligence
 
 **Atma Ram Sanatan Dharma College, University of Delhi** | 2016 – 2019  
 Bachelor of Science (Electronics)
