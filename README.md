@@ -10,7 +10,7 @@ I have professional experience in operational reporting at EXL Services and have
 
 ## About Me
 
-- 🎓 Completed the academic coursework for the **Post Graduate Program in Data Science and Artificial Intelligence at IIIT Bangalore**; final result is awaited and additional sessions are ongoing.
+- 🎓 Pursuing the **Post Graduate Program in Data Science and Artificial Intelligence at IIIT Bangalore**.
 - 💼 Former Associate at **EXL Services**, supporting operational reporting, KPI tracking, data validation, and ad-hoc analysis.
 - 🔎 Interested in understanding the business question behind a metric—not just presenting the number.
 - 🧩 Enjoy working across the analytics workflow: profiling raw data, writing SQL, validating results, modelling data, and communicating findings through dashboards.
