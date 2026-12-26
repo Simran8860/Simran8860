@@ -1,7 +1,7 @@
 # Hi, I'm Simran Tyagi 👋
 
 <p align="center">
-  <img src="neural_connections_HD.gif" alt="Neural Connections animated banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Simran8860/Simran8860/main/neural_connections_HD.gif" alt="Neural Connections animated banner" width="100%" />
 </p>
 
 
